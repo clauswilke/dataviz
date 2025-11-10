@@ -78,7 +78,7 @@ movies from 1906 to 2005. Dots represent individual movies, and lines
 represent the linear regression of the average ranking of each movie
 versus the logarithm of the number of votes the movie has received. In
 most years, movies with a higher number of votes have, on average, a
-higher average ranking. However, this trend has weakend towards the end
+higher average ranking. However, this trend has weakened towards the end
 of the 20th century, and a negative relationship can be seen for movies
 released in the early 2000s. Data Source: Internet Movie Database (IMDB,
 http://imdb.com/)
